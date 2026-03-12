@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALIRO Demo - Feature Showcase</title>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+            color: white;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .demo-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .demo-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .demo-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 3rem;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        .demo-subtitle {
+            font-size: 1.2rem;
+            color: #b8b8b8;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .feature-card {
+            background: rgba(26, 26, 46, 0.8);
+            border: 1px solid #333;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 32px rgba(255, 107, 53, 0.3);
+            border-color: #ff6b35;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: #ff6b35;
+            margin-bottom: 20px;
+        }
+        .feature-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: white;
+        }
+        .feature-description {
+            color: #b8b8b8;
+            line-height: 1.6;
+        }
+        .demo-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin: 20px 10px;
+        }
+        .demo-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+        }
+        .demo-footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid #333;
+            color: #888;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="demo-container">
+        <div class="demo-header">
+            <h1 class="demo-title">KALIRO ONLINE TV & RADIO</h1>
+            <p class="demo-subtitle">Experience the Future of Entertainment</p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-tv"></i>
+                </div>
+                <h3 class="feature-title">Live TV Channels</h3>
+                <p class="feature-description">
+                    Watch 4 premium TV channels including News, Entertainment, Sports, and Music. 
+                    High-quality streaming with interactive controls and favorites system.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-radio"></i>
+                </div>
+                <h3 class="feature-title">Radio Stations</h3>
+                <p class="feature-description">
+                    Listen to 4 diverse radio stations with full audio controls, volume adjustment, 
+                    and seamless station switching. Perfect for any mood.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3 class="feature-title">Live Schedule</h3>
+                <p class="feature-description">
+                    Real-time programming schedule with live/upcoming/ended status indicators. 
+                    Never miss your favorite shows with automatic updates.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3 class="feature-title">Responsive Design</h3>
+                <p class="feature-description">
+                    Fully responsive design that works perfectly on desktop, tablet, and mobile devices. 
+                    Installable as a PWA for app-like experience.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-keyboard"></i>
+                </div>
+                <h3 class="feature-title">Keyboard Shortcuts</h3>
+                <p class="feature-description">
+                    Powerful keyboard shortcuts for quick control: Spacebar for play/pause, 
+                    arrow keys for station switching, M for mute, and Escape for modals.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 class="feature-title">Favorites System</h3>
+                <p class="feature-description">
+                    Save your favorite channels and stations with persistent storage. 
+                    Quick access to your preferred content with visual indicators.
+                </p>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="demo-button">
+                <i class="fas fa-play"></i> Launch KALIRO
+            </a>
+            <a href="README.md" class="demo-button" style="background: transparent; border: 2px solid #ff6b35;">
+                <i class="fas fa-book"></i> View Documentation
+            </a>
+        </div>
+
+        <div class="demo-footer">
+            <p>© 2024 KALIRO ONLINE TV & RADIO. Built with modern web technologies for the best entertainment experience.</p>
+            <p>
+                <i class="fas fa-code"></i> HTML5 • CSS3 • JavaScript ES6+ • PWA • Service Worker
+            </p>
+        </div>
+    </div>
+</body>
+</html>

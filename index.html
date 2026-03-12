@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KALIRO ONLINE TV & RADIO - Your Entertainment Hub</title>
+    <meta name="description" content="KALIRO ONLINE TV & RADIO - Stream live TV and radio shows, music, news, and entertainment 24/7">
+    <meta name="keywords" content="online tv, radio, streaming, entertainment, live shows, music">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff6b35">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="KALIRO">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-broadcast-tower"></i>
+                <span>KALIRO</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tv" class="nav-link">TV</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#radio" class="nav-link">Radio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#schedule" class="nav-link">Schedule</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-main">KALIRO</span>
+                <span class="title-sub">ONLINE TV & RADIO</span>
+            </h1>
+            <p class="hero-description">
+                Experience premium entertainment with our live TV channels and radio stations. 
+                Stream your favorite shows, music, and news 24/7.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('tv')">
+                    <i class="fas fa-tv"></i>
+                    Watch TV
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('radio')">
+                    <i class="fas fa-radio"></i>
+                    Listen Radio
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- TV Section -->
+    <section id="tv" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Live Kaliro Online TV Channels</h2>
+                <p class="section-subtitle">Watch your favorite shows and programs in high quality</p>
+            </div>
+            
+            <div class="tv-grid">
+                <div class="tv-card" data-channel="news">
+                    <div class="tv-card-header">
+                        <div class="tv-logo">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <div class="tv-info">
+                            <h3>KALIRO Online News</h3>
+                            <p>Breaking News & Updates</p>
+                        </div>
+                        <div class="tv-status live">LIVE</div>
+                    </div>
+                    <div class="tv-preview">
+                        <div class="tv-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Click to watch</p>
+                        </div>
+                    </div>
+                    <div class="tv-controls">
+                        <button class="btn-play" onclick="playChannel('news')">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="btn-favorite" onclick="toggleFavorite('news')">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card" data-channel="entertainment">
+                    <div class="tv-card-header">
+                        <div class="tv-logo">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="tv-info">
+                            <h3>KALIRO Online Entertainment</h3>
+                            <p>Movies & Shows</p>
+                        </div>
+                        <div class="tv-status live">LIVE</div>
+                    </div>
+                    <div class="tv-preview">
+                        <div class="tv-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Click to watch</p>
+                        </div>
+                    </div>
+                    <div class="tv-controls">
+                        <button class="btn-play" onclick="playChannel('entertainment')">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="btn-favorite" onclick="toggleFavorite('entertainment')">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card" data-channel="sports">
+                    <div class="tv-card-header">
+                        <div class="tv-logo">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <div class="tv-info">
+                            <h3>KALIRO Online Sports</h3>
+                            <p>Live Sports Events</p>
+                        </div>
+                        <div class="tv-status live">LIVE</div>
+                    </div>
+                    <div class="tv-preview">
+                        <div class="tv-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Click to watch</p>
+                        </div>
+                    </div>
+                    <div class="tv-controls">
+                        <button class="btn-play" onclick="playChannel('sports')">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="btn-favorite" onclick="toggleFavorite('sports')">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="tv-card" data-channel="music">
+                    <div class="tv-card-header">
+                        <div class="tv-logo">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="tv-info">
+                            <h3>KALIRO Online Music</h3>
+                            <p>Music Videos & Concerts</p>
+                        </div>
+                        <div class="tv-status live">LIVE</div>
+                    </div>
+                    <div class="tv-preview">
+                        <div class="tv-placeholder">
+                            <i class="fas fa-play-circle"></i>
+                            <p>Click to watch</p>
+                        </div>
+                    </div>
+                    <div class="tv-controls">
+                        <button class="btn-play" onclick="playChannel('music')">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="btn-favorite" onclick="toggleFavorite('music')">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Radio Section -->
+    <section id="radio" class="section radio-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kaliro Online Radio Stations</h2>
+                <p class="section-subtitle">Listen to your favorite music and talk shows</p>
+            </div>
+            
+            <div class="radio-player">
+                <div class="player-main">
+                    <div class="player-info">
+                        <div class="station-logo">
+                            <i class="fas fa-radio"></i>
+                        </div>
+                        <div class="station-details">
+                            <h3 id="current-station">KALIRO ONLINE TV & RADIO</h3>
+                            <p id="current-show">Top Hits & Latest Music</p>
+                            <div class="station-genre">Pop • Rock • Hip-Hop</div>
+                        </div>
+                    </div>
+                    
+                    <div class="player-controls">
+                        <button class="control-btn" onclick="previousStation()">
+                            <i class="fas fa-step-backward"></i>
+                        </button>
+                        <button class="control-btn play-btn" id="play-btn" onclick="togglePlay()">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="control-btn" onclick="nextStation()">
+                            <i class="fas fa-step-forward"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" id="volume-slider" min="0" max="100" value="70" onchange="setVolume(this.value)">
+                    </div>
+                </div>
+                
+                <div class="radio-stations">
+                    <div class="station-item active" data-station="kaliro-fm" onclick="selectStation('kaliro-fm')">
+                        <div class="station-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="station-info">
+                            <h4>KALIRO ONLINE TV & RADIO</h4>
+                            <p>Top Hits & Latest Music</p>
+                        </div>
+                        <div class="station-status">
+                            <div class="signal-bars">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="station-item" data-station="kaliro-news" onclick="selectStation('kaliro-news')">
+                        <div class="station-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <div class="station-info">
+                            <h4>KALIRO ONLINE News</h4>
+                            <p>News & Talk Shows</p>
+                        </div>
+                        <div class="station-status">
+                            <div class="signal-bars">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="station-item" data-station="kaliro-classic" onclick="selectStation('kaliro-classic')">
+                        <div class="station-icon">
+                            <i class="fas fa-compact-disc"></i>
+                        </div>
+                        <div class="station-info">
+                            <h4>KALIRO Classic</h4>
+                            <p>Classic Hits & Oldies</p>
+                        </div>
+                        <div class="station-status">
+                            <div class="signal-bars">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="station-item" data-station="kaliro-jazz" onclick="selectStation('kaliro-jazz')">
+                        <div class="station-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="station-info">
+                            <h4>KALIRO ONLINE Jazz</h4>
+                            <p>Smooth Jazz & Blues</p>
+                        </div>
+                        <div class="station-status">
+                            <div class="signal-bars">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Today's Schedule</h2>
+                <p class="section-subtitle">Check out what's coming up today</p>
+            </div>
+            
+            <div class="schedule-tabs">
+                <button class="tab-btn active" onclick="showSchedule('tv')">KALIRO ONLINETV Schedule</button>
+                <button class="tab-btn" onclick="showSchedule('radio')">Radio Schedule</button>
+            </div>
+            
+            <div class="schedule-content">
+                <div class="schedule-tv active" id="schedule-tv">
+                    <div class="schedule-item">
+                        <div class="schedule-time">06:00</div>
+                        <div class="schedule-info">
+                            <h4>Morning News</h4>
+                            <p>KALIRO ONLINE News</p>
+                        </div>
+                        <div class="schedule-status">Live</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">08:00</div>
+                        <div class="schedule-info">
+                            <h4>Breakfast Show</h4>
+                            <p>KALIRO ONLINE Entertainment</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">12:00</div>
+                        <div class="schedule-info">
+                            <h4>Lunch Time Music</h4>
+                            <p>KALIRO ONLINE Music</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">18:00</div>
+                        <div class="schedule-info">
+                            <h4>Evening Sports</h4>
+                            <p>KALIRO ONLINE Sports</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                </div>
+                
+                <div class="schedule-radio" id="schedule-radio">
+                    <div class="schedule-item">
+                        <div class="schedule-time">06:00</div>
+                        <div class="schedule-info">
+                            <h4>Morning Drive</h4>
+                            <p>KALIRO ONLINE TV & RADIO</p>
+                        </div>
+                        <div class="schedule-status">Live</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">10:00</div>
+                        <div class="schedule-info">
+                            <h4>Classic Hour</h4>
+                            <p>KALIRO Classic</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">14:00</div>
+                        <div class="schedule-info">
+                            <h4>Jazz Afternoon</h4>
+                            <p>KALIRO Jazz</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">20:00</div>
+                        <div class="schedule-info">
+                            <h4>Evening News</h4>
+                            <p>KALIRO ONLINE News</p>
+                        </div>
+                        <div class="schedule-status">Upcoming</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About KALIRO ONLINE TV & RADIO</h2>
+                <p class="section-subtitle">Your premier destination for entertainment</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to KALIRO ONLINE TV & RADIO</h3>
+                    <p>
+                        KALIRO is your ultimate entertainment hub, offering a diverse range of live TV channels 
+                        and radio stations. We bring you the latest news, music, sports, and entertainment 
+                        content 24/7, ensuring you never miss out on what matters most.
+                    </p>
+                    <p>
+                        Our platform is designed to provide seamless streaming experiences across all devices, 
+                        with high-quality audio and video content that keeps you connected to the world.
+                    </p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-hd-video"></i>
+                            <h4>HD Quality</h4>
+                            <p>Crystal clear streaming in high definition</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Mobile Friendly</h4>
+                            <p>Access from any device, anywhere</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <h4>24/7 Streaming</h4>
+                            <p>Round-the-clock entertainment</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Free Access</h4>
+                            <p>No subscription required</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">TV Channels</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Radio Stations</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1M+</div>
+                        <div class="stat-label">Listeners</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Live Streaming</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@kaliro.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+256752496465</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Media Street, Kaliro Town Council</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Support Hours</h4>
+                            <p>24/7 Customer Support</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <span>KALIRO ONLINE TV & RADIO</span>
+                    </div>
+                    <p>Your premier destination for online TV and radio entertainment.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tv">TV Channels</a></li>
+                        <li><a href="#radio">Radio Stations</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on new shows and features.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p> &copy; 2026 KALIRO ONLINE TV & RADIO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Media Player Modal -->
+    <div class="modal" id="media-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Now Playing</h3>
+                <button class="modal-close" onclick="closeModal()" aria-label="Close modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="media-player" id="media-player">
+                    <div class="player-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Media player will appear here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
